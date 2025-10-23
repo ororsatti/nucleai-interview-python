@@ -31,14 +31,13 @@ def task(str, N, alignment):
     if alignment == "center":
         for line in lines:
             l = " ".join(line)
-            padding = (N - len(l)) // 2
-            final += " " * padding + l + "\n"
+            final += l.center(N) + "\n"
 
     return final
 
 
 def main():
-    print(task("My name is Roman", 7, "right"))
+    print(task("My name is Roman", 7, "center"))
 
 
 if __name__ == "__main__":
